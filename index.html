@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kyung Min Kim — Pilot Episodes</title>
+<meta name="claude:search" content="A clean white portfolio site, Pilot Episodes, with a floating pill navigation bar, a short bio and a list of projects. Each project page has a large centered title, a meta row with a tag, link buttons, and a rounded card for a prototype screen recording. It resembles a minimal researcher or designer portfolio.">
+<meta name="description" content="Kyung Min Kim — interaction designer. Pilot Episodes: an archive of projects and prototype recordings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#1d1d1f;--head:#3a3a3c;--mute:#6e6e73;--line:#ececee;--card:#f4f4f5;--acc:#2b3bd6;--tag:#eef0ff;--pill:#f2f2f3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.65 Inter,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.03em;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:14px;z-index:5;max-width:660px;margin:14px auto 0;padding:0 16px}
+.nav div{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:999px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 8px 28px rgba(0,0,0,.07);padding:6px 6px 6px 20px}
+.nav .me{font-weight:600;font-size:15px;text-decoration:none;margin-right:auto;white-space:nowrap}
+.nav a.t{text-decoration:none;padding:8px 14px;border-radius:999px;font-size:14px;color:var(--head)}
+.nav a.t:hover{background:var(--pill)}
+.nav a.t[aria-current]{background:var(--pill);color:var(--ink)}
+
+</style>
+<header class="nav"><div>
+  <a class="me" href="#overview">Kyung Min Kim</a>
+  <a class="t" href="#overview" data-k="projects">Projects</a>
+  <a class="t" href="#about" data-k="about">About</a>
+</div></header>
+
+<style>
+main{max-width:660px;margin:0 auto;padding:0 20px 96px}
+.home{margin:64px 0 0}
+.home h1{font-size:18px;line-height:1.3;font-weight:600;margin:0 0 2px}
+.home .role{font-size:15.5px;color:var(--mute);margin:0 0 24px}
+.home .bio{margin:0 0 14px;color:var(--head)}
+.home h2{font-size:17px;font-weight:500;margin:56px 0 4px}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none;align-items:start}
+.row:hover .th{transform:translateY(-2px)}
+.th{aspect-ratio:16/10;border-radius:10px;background:var(--card);overflow:hidden;display:flex;align-items:flex-end;padding:10px;transition:transform .2s;position:relative}
+.th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.th span{font-size:12px;color:var(--mute)}
+.row b{display:block;font-weight:600;font-size:15.5px;line-height:1.35}
+.row .s{display:block;color:var(--head);font-size:14.5px;line-height:1.45;margin:2px 0 6px}
+.row .m{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:13px;color:var(--mute)}
+.chip{display:inline-block;background:var(--tag);color:var(--acc);border-radius:999px;padding:2px 9px;font-size:12.5px;font-style:normal}
+.award{background:#fff4e5;color:#a35a00}
+@media(max-width:480px){.row{grid-template-columns:110px minmax(0,1fr);gap:14px}}
+</style>
+<main>
+
+<!-- ============ HOME ============ -->
+<section id="overview" class="view home">
+  <h1>Kyung Min Kim</h1>
+  <p class="role">Interaction Designer @ Samsung Electronics</p>
+  <p class="bio">I study how AI shapes human abilities across generations. Not what AI can do, but what stays with people after they use it.</p>
+  <p class="bio">I write near futures early, screen them with real people, watch what happens, and rewrite so that people, not defaults, decide what comes next. These are my pilot episodes, with recordings of the prototypes I built.</p>
+
+  <h2>Part 1 · Those who remember life before AI</h2>
+  <a class="row" href="#tweak"><span class="th"><img src="images/thumb-tweak.jpg" alt=""><span>Tweak</span></span><span><b>Tweak</b><span class="s">A feed that lets you choose how far from your taste to go</span><span class="m">2023, 2026 <em class="chip">Design · Rebuild</em></span></span></a>
+  <a class="row" href="#asque"><span class="th"><img src="images/thumb-asque.jpg" alt=""><span>asque</span></span><span><b>asque</b><span class="s">A plugin that asks before it answers</span><span class="m">2023 <em class="chip">Design</em></span></span></a>
+  <a class="row" href="#turn-zero"><span class="th"><img src="images/thumb-turn-zero.jpg" alt=""><span>Turn Zero</span></span><span><b>Turn Zero</b><span class="s">A reception before the conversation with AI</span><span class="m">2026 <em class="chip">Design · Pilot plan</em></span></span></a>
+  <a class="row" href="#companion-that-flies"><span class="th"><img src="images/thumb-flybot.jpg" alt=""><span>A Companion That Flies</span></span><span><b>A Companion That Flies</b><span class="s">Designing an indoor robot that comes to the question</span><span class="m">Samsung Electronics · 2025–2026 <em class="chip">Industry</em></span></span></a>
+  <a class="row" href="#already-aired"><span class="th"><img src="images/thumb-already-aired.jpg" alt=""><span>Already Aired</span></span><span><b>Already Aired</b><span class="s">How people use fiction when real robots and AI launch</span><span class="m">2026 <em class="chip">Study</em></span></span></a>
+
+  <h2>Part 2 · Those growing up with AI</h2>
+  <a class="row" href="#different-children"><span class="th"><img src="images/dremo-minimo.jpg" alt=""><span>One Robot, Different Children</span></span><span><b>One Robot, Different Children</b><span class="s">What a companion robot should keep, and who decides</span><span class="m">Samsung Electronics <em class="chip award">Red Dot 2026 · Best of the Best</em></span></span></a>
+
+
+  <h2>Also airing</h2>
+  <a class="row" href="#ai-kitchen"><span class="th"><img src="images/ai-kitchen.jpg" alt=""><span>AI Kitchen</span></span><span><b>AI Kitchen</b><span class="s">A kitchen that gives people back their time</span><span class="m">Samsung Electronics <em class="chip award">Red Dot 2026</em></span></span></a>
+  <a class="row" href="#not-raining-ai"><span class="th"><img src="images/thumb-forecast.jpg" alt=""><span>It's Not Raining AI (Yet)</span></span><span><b>It's Not Raining AI (Yet)</b><span class="s">A weather forecast for who is actually on the web</span><span class="m">2026 <em class="chip">Design · Data</em></span></span></a>
+
+  <h2>Previously on</h2>
+  <a class="row" href="#pov"><span class="th"><img src="images/thumb-pov.jpg" alt=""><span>POV</span></span><span><b>POV</b><span class="s">A projector that turns everyday objects into screens</span><span class="m">Samsung Design Membership · 2022 <em class="chip">Design · Team</em></span></span></a>
+  <a class="row" href="#morph"><span class="th"><img src="images/thumb-morph.jpg" alt=""><span>Morph</span></span><span><b>Morph</b><span class="s">A room that changes with your mode</span><span class="m">Samsung Design Membership · 2023 <em class="chip">Design · Team</em></span></span></a>
+</section>
+
+<style>
+.about{margin:64px 0 0}
+.about h1{font-size:22px;line-height:1.3;font-weight:600;margin:0 0 16px}
+.about h2{font-size:17px;font-weight:500;margin:40px 0 8px}
+.about p{margin:0 0 14px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:18px 0}
+.steps div{background:var(--card);border-radius:12px;padding:14px;font-size:14px;line-height:1.45}
+.steps b{display:block;font-size:15px;margin-bottom:4px}
+.steps i{display:block;color:var(--mute);margin-top:6px;font-style:normal;font-size:12.5px}
+</style>
+<!-- ============ ABOUT ============ -->
+<section id="about" class="view about" hidden>
+  <h1>Futures are easier to rewrite before they air.</h1>
+  <p>I study how AI shapes human abilities across generations. Not what AI can do, but what stays with people after they use it.</p>
+  <p>Part 1 follows those who remember life before AI and still remember choosing, questioning and judging for themselves; I am one of them. Part 2 asks how the same abilities take shape for children who grow up with AI from the beginning. Both generations may lose, extend, or discover abilities. What differs is where they begin.</p>
+  <h2>How I approach</h2>
+  <div class="steps">
+    <div><b>Write</b>A scenario, a prototype, a demo.</div>
+    <div><b>Screen</b>Put it in front of people before it ships.</div>
+    <div><b>Watch</b>What they do, not only what they say.</div>
+    <div><b>Rewrite</b>Change the design, and my assumptions.</div>
+  </div>
+</section>
+
+<style>
+.p{margin-top:64px}
+.p .crumb{margin:0 0 12px;font-size:14px}
+.p .crumb a{display:inline-flex;align-items:center;gap:6px;color:#a1a1a6;text-decoration:none;padding:6px 10px 6px 0;transition:color .15s}
+.p .crumb a:hover{color:var(--ink)}
+.p .crumb svg{transition:transform .15s}.p .crumb a:hover svg{transform:translateX(-3px)}
+.p h1{font-size:26px;line-height:1.2;font-weight:600;margin:0 0 4px}
+.p .sub{font-size:16px;color:var(--mute);margin:0 0 16px;line-height:1.45}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:14px;color:var(--mute);margin:0 0 18px}
+.meta span:first-child{color:var(--ink)}
+.meta i{font-style:normal;color:#c7c7cc}
+.meta .chip{font-size:12.5px;padding:3px 10px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:38px;padding:0 16px;border-radius:999px;text-decoration:none;font-size:14px;border:1.5px solid #dcdce0;color:var(--ink)}
+.btn.k{background:#141416;border-color:#141416;color:#fff}
+.btn:hover{border-color:#a9a9ae}
+.btn.k:hover{background:#000}
+.hero{margin:0 0 36px;background:var(--card);border-radius:16px;padding:clamp(10px,3vw,24px)}
+.hero video,.hero img{display:block;width:100%;height:auto;border-radius:8px;background:#e9e9ec;box-shadow:0 1px 2px rgba(0,0,0,.04),0 8px 24px rgba(0,0,0,.06)}
+.hero figcaption{font-size:13px;color:var(--mute);margin-top:12px;line-height:1.5}
+.hero.missing video,.hero.missing img{display:none}
+.slot{display:none;aspect-ratio:16/9;border:1.5px dashed #b9bff5;border-radius:8px;background:#fafafe;align-items:center;justify-content:center;flex-direction:column;gap:4px;text-align:center;padding:12px;font-size:13.5px;color:var(--acc)}
+.slot code{font-size:12.5px;color:var(--ink);letter-spacing:0}
+.hero.missing .slot{display:flex}
+body.hide-slots .hero.missing{display:none}
+.body{margin:0}
+.body .lead{font-size:16.5px;line-height:1.55;font-weight:500;margin:0 0 20px}
+.body h2{font-size:16.5px;font-weight:600;margin:32px 0 6px}
+.body p{margin:0 0 14px;color:var(--head)}
+.body .who{background:var(--card);border-radius:12px;padding:12px 16px;font-size:13.5px;line-height:1.55;color:var(--head);margin:0 0 24px}
+.body .who b{color:var(--ink);font-weight:600}
+.body blockquote{margin:22px 0;padding-left:14px;border-left:2px solid var(--acc);font-size:16px;line-height:1.5;font-weight:500;color:var(--ink)}
+.body ul{padding-left:20px;margin:0 0 16px}
+.body li{margin-bottom:6px}
+.body .lim{font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:14px;margin-top:28px}
+.next{display:block;margin:48px 0 0;font-size:14px;color:var(--mute);text-decoration:none}
+.next:hover{color:var(--ink)}
+</style>
+
+<style>
+.rel{margin:64px 0 0;padding-top:8px}
+.chain{position:relative;margin:0 0 48px}
+.chain svg{position:absolute;inset:0;overflow:visible;pointer-events:none}
+.chain line{stroke:var(--ink);stroke-width:1.5;stroke-linecap:round}
+.chain a{position:absolute;border-radius:50%;background:var(--card) center/cover no-repeat;box-shadow:0 0 0 1px rgba(0,0,0,.06);transform:translate(-50%,-50%);transition:transform .18s ease}
+.chain a:hover,.chain a:focus-visible{transform:translate(-50%,-50%) scale(1.18)}
+.chain a[aria-current]{box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--ink)}
+.chain a span{position:absolute;inset:0;display:grid;place-items:center;font-size:12px;font-weight:600;color:var(--mute)}
+.chain a em{position:absolute;left:-4px;bottom:calc(100% + 10px);transform:translateY(4px);white-space:nowrap;font-style:normal;font-size:12.5px;font-weight:500;letter-spacing:-.02em;background:var(--ink);color:#fff;padding:5px 10px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .15s,transform .15s;z-index:2}
+.chain a em::after{content:"";position:absolute;left:calc(var(--r) + 4px);top:100%;margin-left:-5px;border:5px solid transparent;border-top-color:var(--ink)}
+.chain a:hover em,.chain a:focus-visible em{opacity:1;transform:translateY(0)}
+.chain a:hover{z-index:3}
+.chain a.tb em{bottom:auto;top:calc(100% + 10px);transform:translateY(-4px)}
+.chain a.tb em::after{top:auto;bottom:100%;border-top-color:transparent;border-bottom-color:var(--ink)}
+.chain a.tb:hover em,.chain a.tb:focus-visible em{transform:translateY(0)}
+.card.hl{border-color:var(--ink)}
+.rel h3{font-size:19px;font-weight:600;margin:0 0 14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{display:block;text-decoration:none;background:#f7f7f5;border:1px solid #e4e4e1;border-radius:18px;padding:18px 20px 40px;transition:border-color .15s}
+.card:hover{border-color:#bdbdb8}
+.card .cm{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;color:var(--mute);margin-bottom:8px}
+.card b{display:block;font-weight:500;font-size:17px;line-height:1.35;color:var(--ink)}
+.card .cs{display:block;font-size:14px;color:var(--mute);margin-top:4px;line-height:1.45}
+</style>
+<!-- ============ TWEAK ============ -->
+<article id="tweak" class="view p" hidden>
+  <p class="crumb"><a href="#overview" aria-label="Back to projects"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Projects</a></p>
+  <h1>Tweak</h1>
+  <p class="sub">A feed that lets you choose how far from your taste to go</p>
+  <div class="meta"><span>Personal project</span><i>·</i><span>Solo</span><i>·</i><span>2023, 2026</span><em class="chip">Design · Rebuild</em></div>
+  <div class="btns"><a class="btn k" href="#tweak-rebuild">How I checked it</a></div>
+  <figure class="hero"><video src="videos/tweak-demo.mp4" poster="images/tweak-poster.jpg" controls muted playsinline preload="metadata"></video><div class="slot">Screen recording<code>videos/tweak-demo.mp4</code></div><figcaption>The rebuild running on The New York Times' 100 best TV shows of the century: explore the taste space, then set how far to go.</figcaption></figure>
+  <div class="body">
+    <p class="lead">A feed decides what's close to you. Tweak lets you see the edge, choose how far to go, and meet what's there without prejudging it.</p>
+    <p class="who"><b>Credits</b> · Concept: Samsung Design Membership, Jan–Feb 2023 (solo) · Rebuild: Oct–Nov 2026 (solo; design decisions, labeling and analysis by me; implementation with Claude Code)<br><b>With people</b> · 3 interviews (Feb 2023) · 20 shows I labeled by hand, blind to the model</p>
+    <p>In 2023, the apps I used were getting better at knowing my tastes. I liked their recommendations, but sometimes I wanted to go somewhere they would not take me, and to decide for myself when to step outside my bubble.</p>
+    <p>Tweak is a content discovery interface that maps content by its distance from your taste, lets you set how far to explore, either across works or across people, and lets you meet unfamiliar picks before judging them. Instead of removing the algorithm, it opens it up.</p>
+  </div>
+  <figure class="hero"><img src="images/tweak-2023-screens.png" alt="Four 2023 Tweak screens: explore, filter, blind listen, save"><div class="slot">Figure<code>images/tweak-2023-screens.png</code></div><figcaption>The 2023 screens: Space &amp; Random Explore, Custom Filter, Blind Listen, Save Moment.</figcaption></figure>
+  <div class="body">
+    <h2 id="tweak-rebuild">The rebuild, and how I checked it</h2>
+    <p>In 2026 I came back to see whether the idea held up with real data. Each show is placed by its text, genre and form. The AI also labeled every show's form and values, so before the design relied on them I labeled 20 shows myself in a blind tool I built, never seeing the model's answers. Form agreed (Spearman 0.78); values didn't (0.30). So form went into the distance, and values stayed out, as a lens to look through.</p>
+    <p class="lim">Limits: one annotator (me), 20 shows; 100 critically acclaimed shows; the people in Filter are simulated. A design and system contribution, not proof that range controls pop bubbles. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+  </div>
+  <section class="rel"></section>
+  <a class="next" href="#asque">Next · asque →</a>
+</article>
+
+<!-- ============ ASQUE ============ -->
+<article id="asque" class="view p" hidden>
+  <p class="crumb"><a href="#overview" aria-label="Back to projects"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Projects</a></p>
+  <h1>asque</h1>
+  <p class="sub">A plugin that asks before it answers</p>
+  <div class="meta"><span>Personal project</span><i>·</i><span>Solo</span><i>·</i><span>2023</span><em class="chip">Design</em></div>
+  <figure class="hero"><a href="images/asque-page.jpg" target="_blank" rel="noopener"><img src="images/asque-page.jpg" alt="asque: how it works, set up once and used each time, in the browser, documents and design tools"></a><div class="slot">Image<code>images/asque-page.jpg</code></div><figcaption>How it works: set up once, then drag, question first, folded answer, follow up — in the browser, documents and design tools. Open the image to see it full size.</figcaption></figure>
+  <div class="body">
+    <p class="lead">Drag over anything you're reading, designing or writing, and asque asks you a question before it gives you an answer.</p>
+    <p class="who"><b>Credits</b> · May–Jun 2023 · Solo: concept, UI and GUI design<br><b>With people</b> · None yet — a design concept built from two personas and one study (Danry et al., 2023)</p>
+    <p>In 2023, generative AI was moving into everyday work. I wanted its help, but I also wanted to see where my own thoughts would take me. Mapping how people developed an idea with a chat AI showed three problems: accepting the answer without judging it, having nothing to push back with, and looking for a correct answer rather than a way to think.</p>
+    <p>One study showed that framing AI feedback as questions helped people spot flawed reasoning (Danry et al., 2023). How questions could fit the tools people already work in was still open. asque works in the browser, in documents and in design tools: select a passage, and it asks about that exact part first. The answer is there, folded, and you decide when to open it.</p>
+    <p class="lim">Limits: a 2023 design concept; it was not tested with users.</p>
+  </div>
+  <section class="rel"></section>
+  <a class="next" href="#turn-zero">Next · Turn Zero →</a>
+</article>
+
+<!-- ============ TURN ZERO ============ -->
+<article id="turn-zero" class="view p" hidden>
+  <p class="crumb"><a href="#overview" aria-label="Back to projects"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Projects</a></p>
+  <h1>Turn Zero</h1>
+  <p class="sub">A reception before the conversation with AI</p>
+  <div class="meta"><span>Personal project</span><i>·</i><span>Solo</span><i>·</i><span>2026</span><em class="chip">Design · Pilot plan</em></div>
+  <figure class="hero"><video src="videos/turn-zero-demo.mp4" poster="images/turn-zero-poster.jpg" controls muted playsinline preload="metadata"></video><div class="slot">Working demo recording<code>videos/turn-zero-demo.mp4</code></div><figcaption>Working demo, typed live: the reception asks only for what is missing, gives the person's words back on a card, then a short AI chat of at most five turns with their own "enough" pinned on screen, and the close: "Did you get it?" Not yet tested with people.</figcaption></figure>
+  <div class="body">
+    <p class="lead">In a chat that never runs out of turns, what was I actually looking for? Turn Zero is an intake step for AI chat: a conversation before the conversation, so that the decision to start one is mine.</p>
+    <p class="who"><b>Credits</b> · Research, question design, UX/UI and pilot plan; working demo built with Claude Code · Previously on: asque (2023)<br><b>With people</b> · Planned — five people, two or three of their own questions each</p>
+    <p>I now bring even important questions in my life to AI. Sometimes I open a chat before I know quite why. In 1968, Robert Taylor described how a librarian works back from the question someone asks toward the need underneath. I borrowed that direction for a chat box, with one change: working back can end in realizing no further conversation is needed.</p>
+  </div>
+  <figure class="hero"><img src="images/turn-zero-screens.png" alt="Turn Zero screens: enter, reception, reception card"><div class="slot">Figure<code>images/turn-zero-screens.png</code></div><figcaption>Enter, reception, and the card that gives your words back.</figcaption></figure>
+  <div class="body">
+    <p>The reception asks only for what is still missing. Its questions are written in advance, and only the person's own words go inside them. "I'm not sure" counts as an answer. Stopping at the card is a complete outcome, and a chat with AI is one of several ways to go on.</p>
+    <blockquote>If we give back the moment of deciding whether to ask, does putting a need into words make it clearer, change it, or turn out to be enough on its own?</blockquote>
+    <p>My goal is not to help people do everything without AI, but to give them the chance to decide when they need it.</p>
+    <p class="lim">Status: a working demo and a five-person pilot plan; no pilot sessions yet.</p>
+  </div>
+  <section class="rel"></section>
+  <a class="next" href="#companion-that-flies">Next · A Companion That Flies →</a>
+</article>
+
+<!-- ============ FLYBOT ============ -->
+<article id="companion-that-flies" class="view p" hidden>
+  <p class="crumb"><a href="#overview" aria-label="Back to projects"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Projects</a></p>
+  <h1>A Companion That Flies</h1>
+  <p class="sub">Designing an indoor robot that comes to the question</p>
+  <div class="meta"><span>Samsung Electronics</span><i>·</i><span>2025–2026</span><em class="chip">Industry</em></div>
+  <figure class="hero"><img src="images/flybot.jpg" alt="Illustration: a person looks up as a bird circles overhead, each position linked by a dashed line to one point"><div class="slot">Image<code>images/flybot.jpg</code></div></figure>
+  <div class="body">
+    <p>An industry project that is not yet public. Details will be added here once they can be shared.</p>
+  </div>
+  <section class="rel"></section>
+  <a class="next" href="#already-aired">Next · Already Aired →</a>
+</article>
+
+<!-- ============ ALREADY AIRED ============ -->
+<article id="already-aired" class="view p" hidden>
+  <p class="crumb"><a href="#overview" aria-label="Back to projects"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Projects</a></p>
+  <h1>Already Aired</h1>
+  <p class="sub">How people use fiction when real robots and AI launch</p>
+  <div class="meta"><span>Personal pilot study</span><i>·</i><span>Solo</span><i>·</i><span>2026</span><em class="chip">Study</em></div>
+  <figure class="hero"><img src="images/already-aired-matrix.png" alt="Matrix of fictional works named in comments on each launch"><div class="slot">Figure<code>images/already-aired-matrix.png</code></div><figcaption>Fiction named on each launch. Dot area = comments that named the work; not a ranking.</figcaption></figure>
+  <div class="body">
+    <p class="lead">People had already watched the ideal. When the real one launched, they held it up to the film.</p>
+    <p class="who"><b>Credits</b> · Question, cases and codebook; hand-coded 100 comments blind to the model's labels; collection and LLM labeling scripted with Claude Code · Data: Reddit via the Arctic Shift archive<br><b>With people</b> · 7,964 public comments across ten launches · 100 coded by hand</p>
+    <p>While designing a home robot concept, I noticed people describing machines from science fiction before they had seen what it could do. So I chose ten robot and voice-AI launches from 2014 to 2026, before reading any comments, and looked at what people did with the films they already knew.</p>
+    <p>Fiction came up in few comments, but where it did, it worked as a spec sheet. The same few films kept coming back for each kind of machine, and people used them to say what a product should be, or to measure where it fell short.</p>
+    <blockquote>I do not want what is familiar to me to become a ceiling on what others can imagine.</blockquote>
+    <h2>What's next: same camera, two bodies</h2>
+    <p>One case stayed quiet: a flying home camera drew almost no films, yet people still hesitated. If not a film, perhaps the body itself. With the same camera, does a face, or movement that seems alive, change what it is allowed to see, and does it cost the robot the competence people want from it?</p>
+    <blockquote>Same camera, two bodies. What would you let each one see?</blockquote>
+    <p class="lim">Limits: comments show the fiction people wrote down, not what came to mind. I claim fiction was used as a yardstick, not that it shaped expectations.</p>
+  </div>
+  <section class="rel"></section>
+  <a class="next" href="#different-children">Next · One Robot, Different Children →</a>
+</article>
+
+<!-- ============ ONE ROBOT, DIFFERENT CHILDREN ============ -->
+<article id="different-children" class="view p" hidden>
+  <p class="crumb"><a href="#overview" aria-label="Back to projects"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Projects</a></p>
+  <h1>One Robot, Different Children</h1>
+  <p class="sub">What a companion robot should keep, and who decides</p>
+  <div class="meta"><span>Samsung Electronics</span><i>·</i><span>Dremo &amp; Minimo</span><i>·</i><span>Conversation, persona &amp; interaction design</span><em class="chip award">Red Dot 2026 · Best of the Best</em></div>
+  <div class="btns"><a class="btn" href="https://www.red-dot.org/project/dremo-minimo-90419">Red Dot ↗</a></div>
+  <figure class="hero"><img src="images/dremo-minimo.jpg" alt="Dremo and Minimo, an AI companion robot for children"><div class="slot">Image<code>images/dremo-minimo.jpg</code></div></figure>
+  <div class="body">
+    <p class="lead">One robot has to talk differently to every child.</p>
+    <p class="who"><b>Credits</b> · Red Dot Design Award, Design Concept 2026 — Best of the Best (Babies and Children) · Design lead: Kim Hyojin · Design team: Kim Kyungmin, Seo Mina</p>
+    <p>Dremo &amp; Minimo is a personalised AI companion system that combines adaptive emotional interaction with modular hardware, supporting children's learning and wellbeing across home and outdoor environments.</p>
+    <p>I worked on its conversation, persona and interaction design: a multimodal guideline for voice, body and speech, so the robot stays one recognisable character while the way it talks adapts to each child's temperament and age.</p>
+  </div>
+  <section class="rel"></section>
+  <a class="next" href="#ai-kitchen">Next · AI Kitchen →</a>
+</article>
+
+<!-- ============ POV ============ -->
+<article id="pov" class="view p" hidden>
+  <p class="crumb"><a href="#overview" aria-label="Back to projects"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Projects</a></p>
+  <h1>POV</h1>
+  <p class="sub">A projector that turns everyday objects into screens</p>
+  <div class="meta"><span>Samsung Design Membership</span><i>·</i><span>Team of 4</span><i>·</i><span>2022</span><em class="chip">Design · Team</em></div>
+  <figure class="hero"><video src="videos/pov-exhibition.mp4" poster="images/pov-poster.jpg" controls muted playsinline preload="metadata"></video><div class="slot">Concept film<code>videos/pov-exhibition.mp4</code></div><figcaption>Concept film, 2022: content that follows the state you want to be in, from a screen to the objects around you.</figcaption></figure>
+  <div class="body">
+    <p class="lead">We don't just watch content. We use it to tune ourselves.</p>
+    <p class="who"><b>Credits</b> · Jun–Aug 2022 · Team of 4 (2 UX, 2 ID) · My role: UI/GUI, 3D projection mapping<br><b>With people</b> · Exhibition visitors tried a Wizard-of-Oz demonstration (Aug 2022)</p>
+    <p>People pick content for the state it puts them in — white noise to focus, a playlist for a party — but the content stays locked in a rectangle they have to turn toward. POV pairs a 3D-mapping projector with an app: scan your room with a phone's LiDAR, add the objects you want to project onto, and mix content across them.</p>
+    <p>For the exhibition, I modeled the room in Blender and calibrated a hidden projector so content landed precisely on a real table and chair.</p>
+    <p class="lim">Limits: a demonstration of the experience, not a test of it.</p>
+  </div>
+  <a class="next" href="#morph">Next · Morph →</a>
+</article>
+
+<!-- ============ MORPH ============ -->
+<article id="morph" class="view p" hidden>
+  <p class="crumb"><a href="#overview" aria-label="Back to projects"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Projects</a></p>
+  <h1>Morph</h1>
+  <p class="sub">A room that changes with your mode</p>
+  <div class="meta"><span>Samsung Design Membership</span><i>·</i><span>Team of 5</span><i>·</i><span>2023</span><em class="chip">Design · Team</em></div>
+  <figure class="hero"><video src="videos/morph-app-demo.mp4" poster="images/morph-poster.jpg" controls muted playsinline preload="metadata"></video><div class="slot">App demo recording<code>videos/morph-app-demo.mp4</code></div><figcaption>App demo, 2023: describe the mood you want in words, and Morph drafts a preset of digital mode, posture and environment for you to edit and save. UI in Korean.</figcaption></figure>
+  <div class="body">
+    <p class="lead">We want to reconfigure our homes the way we install and delete apps.</p>
+    <p class="who"><b>Credits</b> · Jun–Aug 2023 · Team of 5 (3 UX, 2 ID) · My role: 40% of UX (UI, GUI, prototyping, branding); built the app demo<br><b>With people</b> · A day observed in the homes of five people in their twenties living alone (June 2023)</p>
+    <p>Living alone in a studio, people work, rest, watch and sleep in one room, and their modes shift in small, continuous steps. Morph is an AI home assistant that reads posture and device use, then refreshes the room — light, sound, devices — to match. People draw their own zones and describe presets in words; a switch on the portable unit lets them say no.</p>
+    <p class="lim">Limits: a Wizard-of-Oz demonstration with a mockup; a person operated the tracking.</p>
+  </div>
+  <a class="next" href="#overview">← All projects</a>
+</article>
+
+<!-- ============ AI KITCHEN ============ -->
+<article id="ai-kitchen" class="view p" hidden>
+  <p class="crumb"><a href="#overview" aria-label="Back to projects"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Projects</a></p>
+  <h1>AI Kitchen</h1>
+  <p class="sub">A kitchen that gives people back their time</p>
+  <div class="meta"><span>Samsung Electronics</span><i>·</i><span>System design</span><i>·</i><span>2024–2025</span><em class="chip award">Red Dot 2026</em></div>
+  <div class="btns"><a class="btn" href="https://www.red-dot.org/project/ai-kitchen-90765">Red Dot ↗</a></div>
+  <figure class="hero"><img src="images/ai-kitchen.jpg" alt="AI Kitchen concept"><div class="slot">Image<code>images/ai-kitchen.jpg</code></div></figure>
+  <div class="body">
+    <p class="lead">Every appliance in the kitchen got smarter. Making a meal didn't get any lighter.</p>
+    <p class="who"><b>Credits</b> · Red Dot Design Award, Design Concept 2026 (Kitchen Appliances and Accessories) · Team lead: Seo Jooho · Design team: Lee Jaehyuk, Joh Moojin, Kim Jieun, Kim Kyungmin, Kang Gaeun, Joung Soonchun</p>
+    <p>AI Kitchen integrates AI and robotics to automate kitchen tasks, combining intelligent storage, preparation, and cooking systems that support healthier living while giving users more time for creativity and daily life.</p>
+    <p>I worked on the system design that connects what to eat, what to prepare, and how it gets cooked, so the work between appliances is no longer left to people.</p>
+  </div>
+  <a class="next" href="#not-raining-ai">Next · It's Not Raining AI (Yet) →</a>
+</article>
+
+<!-- ============ FORECAST ============ -->
+<article id="not-raining-ai" class="view p" hidden>
+  <p class="crumb"><a href="#overview" aria-label="Back to projects"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Projects</a></p>
+  <h1>It's Not Raining AI (Yet)</h1>
+  <p class="sub">A weather forecast for who is actually on the web</p>
+  <div class="meta"><span>Personal project</span><i>·</i><span>Solo</span><i>·</i><span>2026</span><em class="chip">Design · Data</em></div>
+  <figure class="hero"><video src="videos/forecast-demo.mp4" poster="images/forecast-poster.jpg" controls muted playsinline preload="metadata"></video><div class="slot">Screen recording<code>videos/forecast-demo.mp4</code></div><figcaption>The working map: switch between all bots, AI bots and the other layers, step through 24 weeks, and click a sector to see what bots do there.</figcaption></figure>
+  <div class="body">
+    <p class="lead">The headline says bots now outnumber people online. Look closer: most of them aren't AI, and the AI share barely moved.</p>
+    <p class="who"><b>Credits</b> · Nov 2026 · Concept, data analysis, writing and design; built with Claude Code · Data: Cloudflare Radar (CC BY-NC 4.0)</p>
+    <p>A number like "bots passed humans" tells you something changed, but not where you are or what you can still do. I borrowed the three layers of a weather app — current conditions, advisories, and what to bring — and mapped 14 kinds of websites, sized by human visits.</p>
+    <p>In every sector, other bots made up the largest non-human share (31–72% of page requests). AI bots were 2–14%, and under 7% in 12 of 14 sectors. I started out believing the headline; once I measured it, the phrase "AI saturation" itself was wrong.</p>
+  </div>
+  <figure class="hero"><img src="images/forecast-map.jpg" alt="Weather-style map of who is on the web"><div class="slot">Figure<code>images/forecast-map.jpg</code></div><figcaption>The map: land sized by human visits, colour for how much of the traffic is AI bots.</figcaption></figure>
+  <div class="body">
+    <p class="lim">Limits: a design and communication contribution, not a measurement of the web. Cloudflare-served sites only, Oct 17–Nov 14, 2026.</p>
+  </div>
+  <a class="next" href="#pov">Next · POV →</a>
+</article>
+
+</main>
+
+<script>
+{
+  // Set to false before sharing: hides every video/image slot whose file is not uploaded yet.
+  const SHOW_SLOTS = false;
+  if (!SHOW_SLOTS) document.body.classList.add('hide-slots');
+
+
+  const EP = {
+    'tweak': {t:'Tweak', s:'A feed that lets you choose how far from your taste to go', y:'2023, 2026', k:'Design · Rebuild', img:'images/thumb-tweak.jpg'},
+    'asque': {t:'asque', s:'A plugin that asks before it answers', y:'2023', k:'Design', img:'images/thumb-asque.jpg'},
+    'turn-zero': {t:'Turn Zero', s:'A reception before the conversation with AI', y:'2026', k:'Design · Pilot plan', img:'images/thumb-turn-zero.jpg'},
+    'companion-that-flies': {t:'A Companion That Flies', s:'Designing an indoor robot that comes to the question', y:'2025–2026', k:'Industry', img:'images/thumb-flybot.jpg'},
+    'already-aired': {t:'Already Aired', s:'How people use fiction when real robots and AI launch', y:'2026', k:'Study', img:'images/thumb-already-aired.jpg'},
+    'different-children': {t:'One Robot, Different Children', s:'What a companion robot should keep, and who decides', y:'Red Dot 2026', k:'Industry', img:'images/dremo-minimo.jpg', pos:'24% 62%'}
+  };
+  // node centres in px; edges join centres
+  const GRAPHS = [
+    {nodes:{'tweak':[30,58], 'asque':[160,40], 'turn-zero':[290,22]}, edges:[['tweak','asque'],['asque','turn-zero']]},
+    {nodes:{'companion-that-flies':[30,40], 'already-aired':[170,22], 'different-children':[60,112]}, edges:[['companion-that-flies','already-aired'],['companion-that-flies','different-children']]}
+  ];
+  const esc = t => t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+  document.querySelectorAll('.rel').forEach(box => {
+    const id = box.closest('article').id;
+    const g = GRAPHS.find(x => id in x.nodes);
+    if (!g) return;
+    const r = k => k === id ? 23 : 20;
+    const keys = Object.keys(g.nodes);
+    const h = Math.max(...keys.map(k => g.nodes[k][1] + r(k))) + 8;
+    const lines = g.edges.map(([a, b]) => {
+      const [x1, y1] = g.nodes[a], [x2, y2] = g.nodes[b];
+      const d = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / d, uy = (y2 - y1) / d;
+      const ga = r(a) + 9, gb = r(b) + 9;
+      return `<line x1="${x1 + ux * ga}" y1="${y1 + uy * ga}" x2="${x2 - ux * gb}" y2="${y2 - uy * gb}"/>`;
+    }).join('');
+    const imgOk = {};
+    const dots = keys.map(k => {
+      const [x, y] = g.nodes[k], d = r(k) * 2, e = EP[k];
+      const below = keys.some(o => o !== k && g.nodes[o][1] < y - 30 && Math.abs(g.nodes[o][0] - x) < 90);
+      return `<a href="#${k}"${below ? ' class="tb"' : ''} title="${esc(e.t)}" data-k="${k}"${k === id ? ' aria-current="page"' : ''} style="left:${x}px;top:${y}px;width:${d}px;height:${d}px;--r:${r(k)}px"><span>${esc(e.t[0])}</span><em>${k === id ? 'You are here · ' : ''}${esc(e.t)}</em></a>`;
+    }).join('');
+    const cards = keys.filter(k => k !== id).map(k => `<a class="card" data-k="${k}" href="#${k}"><span class="cm"><span>${esc(e2(k).k)}</span><span>${esc(e2(k).y)}</span></span><b>${esc(e2(k).t)}</b><span class="cs">${esc(e2(k).s)}</span></a>`).join('');
+    function e2(k){ return EP[k]; }
+    box.innerHTML = `<div class="chain" style="height:${h}px"><svg>${lines}</svg>${dots}</div><h3>Related episodes</h3><div class="cards">${cards}</div>`;
+    box.querySelectorAll('.chain a').forEach(a => {
+      const card = box.querySelector(`.card[data-k="${a.dataset.k}"]`);
+      if (card) {
+        a.addEventListener('mouseenter', () => card.classList.add('hl'));
+        a.addEventListener('mouseleave', () => card.classList.remove('hl'));
+      }
+    });
+    box.querySelectorAll('.chain a').forEach(a => {
+      const src = EP[a.dataset.k].img;
+      if (!src) return;
+      const im = new Image();
+      im.onload = () => { a.style.backgroundImage = `url('${src}')`; if (EP[a.dataset.k].pos) a.style.backgroundPosition = EP[a.dataset.k].pos; a.querySelector('span').remove(); };
+      im.src = src;
+    });
+  });
+  const views = [...document.querySelectorAll('.view')];
+  const tabs = [...document.querySelectorAll('.nav a.t')];
+  const show = () => {
+    const h = (location.hash || '#overview').slice(1);
+    let cur = views.find(v => v.id === h);
+    let anchor = null;
+    if (!cur) { anchor = document.getElementById(h); cur = anchor ? anchor.closest('.view') : views[0]; }
+    views.forEach(v => v.hidden = v !== cur);
+    const k = cur.id === 'about' ? 'about' : 'projects';
+    tabs.forEach(t => t.toggleAttribute('aria-current', t.dataset.k === k));
+    const t = cur.querySelector('h1').textContent;
+    document.title = (cur.id === 'overview' ? 'Kyung Min Kim — Pilot Episodes' : t + ' — Kyung Min Kim');
+    const go = () => (anchor && anchor !== cur) ? anchor.scrollIntoView() : window.scrollTo(0, 0);
+    go(); requestAnimationFrame(go); setTimeout(go, 60);
+  };
+  document.querySelectorAll('.hero video, .hero img').forEach(m => {
+    const fig = m.closest('.hero');
+    const miss = () => fig.classList.add('missing');
+    m.addEventListener('error', miss);
+    if (m.tagName === 'IMG' && m.complete && !m.naturalWidth) miss();
+    if (m.tagName === 'VIDEO') setTimeout(() => { if (m.readyState === 0 && (m.error || m.networkState === 3)) miss(); }, 2500);
+  });
+  document.querySelectorAll('.th img').forEach(m => {
+    const hide = () => m.remove();
+    m.addEventListener('error', hide);
+    if (m.complete && !m.naturalWidth) hide();
+  });
+  addEventListener('hashchange', show);
+  show();
+}
+</script>
+</body>
+</html>

@@ -31,6 +31,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 .chap .ch,.steps img,.about .aug{transform:translate(var(--mx,0px),var(--my,0px)) rotate(var(--r,0deg)) scale(var(--s,1));transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
 .chap .ch,.steps img{border-radius:1px;box-shadow:0 4px 4px rgba(0,0,0,.25)}
 .steps figure:hover img,.steps figure.tap img{--s:1.025;box-shadow:0 10px 18px rgba(0,0,0,.22)}
+.chap .ch,.about .aug,.steps img,.row .th,.home .me,.chain a{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none;-webkit-tap-highlight-color:transparent}
+.chap .ch,.about .aug{touch-action:pan-y}
+.home .bio a,.row,.steps figure{-webkit-tap-highlight-color:transparent}
 .chap .ch.follow,.about .aug.follow{transition:transform .12s linear,box-shadow .35s;box-shadow:0 10px 20px rgba(0,0,0,.22)}
 @media (prefers-reduced-motion:reduce){.chap .ch,.steps img,.about .aug{transition:none;--mx:0px!important;--my:0px!important;--s:1!important}}
 .steps img{border:0}
@@ -514,6 +517,10 @@ body.hide-slots .hero.missing{display:none}
       el.addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') setTimeout(reset, 450); });
     });
   }
+  // no long-press "save/copy image" menu on interactive images
+  document.addEventListener('contextmenu', e => {
+    if (e.target.closest('.chap .ch, .about .aug, .steps img, .row .th, .home .me, .chain a')) e.preventDefault();
+  });
   // touch: show the hover state on tap, and let link effects play before navigating
   const touch = matchMedia('(hover: none)').matches;
   document.addEventListener('pointerdown', e => {
